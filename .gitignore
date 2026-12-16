@@ -1,0 +1,12 @@
+ds-kuaisearch/
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+/data/
+*.duckdb
+*.duckdb.wal
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
